@@ -168,7 +168,7 @@ header{
     color: white;
     font-size: 15px;
     font-weight: 500;
-    transition: .3s;
+    transition: color .3s ease;
     position: relative;
     white-space: nowrap;
 }
@@ -177,8 +177,12 @@ header{
     color: #111827;
 }
 
-.nav-links li a:hover{
-    color:#3b82f6;
+.nav-links li a:hover,
+.nav-links li a.active,
+.light-mode .nav-links li a:hover,
+.light-mode .nav-links li a.active {
+    color: #3b82f6 !important;
+    font-weight: 600;
 }
 
 .nav-links li a::after{
@@ -189,11 +193,12 @@ header{
     width: 0%;
     height: 2px;
     background: #3b82f6;
-    transition: .3s;
+    transition: width 0.3s ease !important;
 }
 
-.nav-links li a:hover::after{
-    width: 100%;
+.nav-links li a:hover::after,
+.nav-links li a.active::after{
+    width: 100% !important;
 }
 
 /* ===============================
@@ -1276,63 +1281,7 @@ header{
    ACTIVE NAVIGATION
 ================================= */
 
-.nav-links a{
-    position: relative;
-    transition: 0.3s ease;
-}
-
-/* .nav-links a:hover,
-.nav-links a.active{
-    color: #3b82f6;
-    font-weight: 600;
-} */
-
-.nav-links a::after{
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -6px;
-    width: 0;
-    height: 2px;
-    background: #3b82f6;
-    transition: width 0.3s ease;
-}
-
-/* .nav-links a:hover::after, */
-.nav-links a.active::after{
-    width: 100%;
-}
-
-/* Light Mode */
-.light-mode .nav-links a{
-    color: #111827;
-}
-
-.light-mode .nav-links a:hover,
-.light-mode .nav-links a.active{
-    color: #3b82f6;
-}
-
-.nav-links a.active{
-    color: #3b82f6;
-    font-weight: 700;
-}
-
-.nav-links a::after{
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -6px;
-    width: 0;
-    height: 2px;
-    background: #3b82f6;
-    transition: width 0.3s ease;
-}
-
-.nav-links a:hover::after,
-.nav-links a.active::after{
-    width: 100%;
-}
+/* Navigation active styles handled in nav-links section */
 
 /* ===============================
    LOADING ANIMATION
