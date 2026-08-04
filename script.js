@@ -43,10 +43,17 @@ const scrollTopBtn = document.getElementById("scrollTopBtn");
 if (scrollTopBtn) {
 
     window.addEventListener("scroll", () => {
+<<<<<<< HEAD
         if (window.scrollY > 250) {
             scrollTopBtn.classList.add("active");
         } else {
             scrollTopBtn.classList.remove("active");
+=======
+        if (window.scrollY > 300) {
+            scrollTopBtn.style.display = "flex";
+        } else {
+            scrollTopBtn.style.display = "none";
+>>>>>>> 69df9714c473ca4df481d87a7f5360072ea2bd80
         }
     });
 
@@ -313,6 +320,7 @@ if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
 
+<<<<<<< HEAD
 // React SPA-like Instant Section Jump (Direct Open without slow scrolling)
 document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', function (e) {
@@ -334,6 +342,17 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
             // Highlight nav link instantly
             document.querySelectorAll('.nav-links a').forEach(nav => nav.classList.remove('active'));
             this.classList.add('active');
+=======
+// Smooth Scroll for Navigation Links
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+>>>>>>> 69df9714c473ca4df481d87a7f5360072ea2bd80
         }
     });
 });
@@ -343,6 +362,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 // Console Message
 // ===============================
 
+<<<<<<< HEAD
 // ========================================
 // Projects Carousel Control
 // ========================================
@@ -422,5 +442,7 @@ if (filterBtns.length && blogCards.length) {
     });
 }
 
+=======
+>>>>>>> 69df9714c473ca4df481d87a7f5360072ea2bd80
 console.log("%cWelcome to Dure Haram Portfolio", "color:#3b82f6; font-size:18px; font-weight:bold;");
 console.log("%cDesigned & Developed with HTML, CSS & JavaScript", "color:#22c55e; font-size:14px;");
